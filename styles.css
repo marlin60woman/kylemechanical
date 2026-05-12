@@ -1,0 +1,39 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+
+ background-image: url("background.jpg.png");
+ background-size: contain;
+ background-position: center;
+ background-repeat: no-repeat;
+ background-color: black;
+
+  color: #222;
+  height: 100vh;
+    text-align: center;
+}
+
+.container {
+  position: absolute;
+  bottom: 60px;
+  width: 100%;
+  text-align: center;
+}
+
+h1 {
+  font-size: 16px;
+  margin-bottom: 20px;
+  font-weight: bold;
+  color; white;
+}
+
+p {
+  font-size: 16px;
+  margin: 8px 0;
+  color; white;
+}
